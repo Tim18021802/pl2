@@ -73,9 +73,9 @@ public class TeamProCheck extends JavaPlugin implements Listener {
             return true;
         }
 
-        if (command.getName().equalsIgnoreCase("freeze")) {
+        if (command.getName().equalsIgnoreCase("freze")) {
             if (args.length < 1) {
-                p.sendMessage("§cИспользование: /freeze <ник>");
+                p.sendMessage("§cИспользование: /freze <ник>");
                 return true;
             }
             Player target = Bukkit.getPlayerExact(args[0]);
@@ -95,9 +95,9 @@ public class TeamProCheck extends JavaPlugin implements Listener {
             return true;
         }
 
-        if (command.getName().equalsIgnoreCase("unfreeze")) {
+        if (command.getName().equalsIgnoreCase("unfreze")) {
             if (args.length < 1) {
-                p.sendMessage("§cИспользование: /unfreeze <ник>");
+                p.sendMessage("§cИспользование: /unfreze <ник>");
                 return true;
             }
             Player target = Bukkit.getPlayerExact(args[0]);
