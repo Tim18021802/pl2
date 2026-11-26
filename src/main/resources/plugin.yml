@@ -4,11 +4,11 @@ main: com.example.check.TeamProCheck
 api-version: 1.13
 description: Проверка игроков на читы
 commands:
-  freeze:
+  freze:
     description: Вызвать игрока на проверку
-    usage: /freeze <ник>
-    aliases: [f, frizi]
-  unfreeze:
+    usage: /freze <ник>
+    aliases: [c]
+  unfreze:
     description: Снять игрока с проверки
-    usage: /unfreeze <ник>
-    aliases: [unf, anfrizi]
+    usage: /unfreze <ник>
+    aliases: [unc]
